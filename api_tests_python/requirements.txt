@@ -1,0 +1,8 @@
+pytest
+httpx
+pedantic
+pydantic-settings
+faker
+allure-pytest
+jsonschema
+pytest-xdist
